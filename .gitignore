@@ -1,0 +1,7 @@
+.venv/
+.venv-vllm/
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb.tmp
+models/
+data/processed/*/cache-*.arrow

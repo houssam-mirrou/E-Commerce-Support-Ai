@@ -1,0 +1,20 @@
+[
+  {
+    "example_id": 3820,
+    "instruction": "I want assistance to check the withdcrawal charge",
+    "prediction": "I'll take care of it! I can assist you in checking the withdrawal charge. To do so, please provide me with your account details, and I will be able to provide you with the specific information regarding the withdrawal charge.",
+    "reference": "To check the withdrawal charge, please log in to your account and navigate to the \"Termination Charges\" section. You will find detailed information about the fees associated with withdrawing funds from your account."
+  },
+  {
+    "example_id": 17627,
+    "instruction": "i have got to unsubscribe to ur newsletter",
+    "prediction": "I've understood that you would like to unsubscribe from our newsletter. I apologize if our content has not met your expectations. To proceed with the unsubscription, could you please provide me with the email address you used to subscribe to our newsletter? This will allow me to locate your subscription details and initiate the unsubscription process. Rest assured, your privacy is of utmost importance to us, and we will handle your request promptly.",
+    "reference": "I'm sensitive to the fact that you would like to unsubscribe from our newsletter. It's important to us that we respect your preferences and provide a seamless experience. To process your unsubscribe request, could you please provide me with the email address you used to subscribe? Once I have that information, I will ensure that you are promptly removed from our newsletter subscription list. If there's anything else I can assist you with, please let me know."
+  },
+  {
+    "example_id": 10161,
+    "instruction": "wann open a premium account how can i do it",
+    "prediction": "Thank you for your interest in opening a {{Account Type}} account with us! I'm here to guide you through the process. To open a {{Account Type}} account, you can follow these simple steps:\n\n1. Visit our website and navigate to the account creation page.\n2. Click on the \"Open a {{Account Type}} Account\" button.\n3. Fill in the required information, such as your name, email address, and contact details.\n4. Choose the \"Premium\" account type from the available options.\n5. Review the terms and conditions and click on the \"I Agree\" button.\n6. Complete any additional steps or forms as prompted by the system.\n7. Once you've completed the process, you'll receive an email with further instructions and details about your {{Account Type}} account.\n\nIf you encounter any difficulties or have any questions along the way, please don't hesitate to reach out to our customer support team. We're here to assist you every step of the way. Happy banking!",
+    "reference": "That's fantastic! I'm thrilled to assist you in opening a new premium account. To create a premium account, you can follow these simple steps:\n\n1. Visit our website at {{Website URL}}.\n2. Navigate to the account creation section.\n3. Select the option for a premium account.\n4. Fill in the required information, such as your full name, email address, and preferred username.\n5. Review the terms and conditions and accept them.\n6. Submit your application.\n\nOnce your application is received, our team will review it and get back to you with further instructions and details. If you have any questions or need assistance during the process, please don't hesitate to reach out to our customer support team. We're here to help you every step of the way."
+  }
+]

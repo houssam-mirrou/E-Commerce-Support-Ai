@@ -1,0 +1,10 @@
+{
+  "optimizer_steps": 4,
+  "train_examples": 64,
+  "validation_examples": 16,
+  "train_seconds": 9.730025736000243,
+  "eval_seconds": 0.5877758090000498,
+  "peak_gpu_allocated_mib": 3959.87451171875,
+  "peak_gpu_reserved_mib": 5472.0,
+  "estimated_epoch_minutes": 56.08420931736817
+}

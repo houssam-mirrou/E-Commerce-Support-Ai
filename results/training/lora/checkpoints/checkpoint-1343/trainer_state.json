@@ -1,0 +1,64 @@
+{
+  "best_global_step": 1343,
+  "best_metric": 0.6500740647315979,
+  "best_model_checkpoint": "/home/houssam/Desktop/e-commerce-support/customer-support-llm/results/training/lora/checkpoints/checkpoint-1343",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 1343,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "entropy": 1.1610266783901069,
+      "epoch": 1.0,
+      "grad_norm": 0.7161358594894409,
+      "learning_rate": 0.00018001489203276248,
+      "loss": 0.7179,
+      "mean_token_accuracy": 0.7716954918270875,
+      "num_tokens": 3643186.0,
+      "step": 1343
+    },
+    {
+      "epoch": 1.0,
+      "eval_entropy": 1.088209333859224,
+      "eval_loss": 0.6500740647315979,
+      "eval_mean_token_accuracy": 0.7898148338191162,
+      "eval_num_tokens": 3643186.0,
+      "eval_runtime": 84.516,
+      "eval_samples_per_second": 31.97,
+      "eval_steps_per_second": 31.97,
+      "step": 1343
+    }
+  ],
+  "logging_steps": 1,
+  "max_steps": 13430,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 10,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "EarlyStoppingCallback": {
+      "args": {
+        "early_stopping_patience": 2,
+        "early_stopping_threshold": 0.0
+      },
+      "attributes": {
+        "early_stopping_patience_counter": 0
+      }
+    },
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": false
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 2.873815252502323e+16,
+  "train_batch_size": 1,
+  "trial_name": null,
+  "trial_params": null
+}

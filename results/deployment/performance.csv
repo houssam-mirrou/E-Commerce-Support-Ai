@@ -1,0 +1,3 @@
+engine,model,requests,seconds,mean_batch_latency_seconds,p95_batch_latency_seconds,requests_per_second,output_tokens,output_tokens_per_second,peak_torch_allocated_mib,peak_device_used_mib
+Transformers,published_merged,300,198.92184789599924,5.234785470947348,8.477552433249912,1.5081299674877677,37193,186.9729262692418,3070.1787109375,
+vLLM,published_merged,300,140.6405190350033,3.7010662903948237,5.438152337249994,2.1330979298031068,37616,267.4620390915789,,6640.0
